@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Grade trecker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h2>Grade trecker</h2>
+
+    <div class="row">
+        <input id="subj" placeholder="Subject(e.g,Math)">
+        <input id="score" placeholder="Score(0-100)">
+        <button onclick="addGrade()">Add</button>
+        <button onclick="clearAll">Clear all</button>
+    </div>
+
+    <div class="box">
+       <strong>Grades</strong>
+       <div id="grades" class="list"></div>
+    </div>
+
+    <div class="stats">
+        <div class="box">Average:<span id="avg">-</span></div>
+        <div class="box">Failed(&lt;50):</span id="failed">-<span></div>
+        <div class="box">Best:<span id="best">-</span></div>
+        <div class="box">Worst:<span id="worst">-</span></div>
+    </div>
+    
+    <div class="box progress">
+        <div class="bar"><div id="fill" class="fill"></div></div>
+    </div>
+
+    <div id="rec" class="rec">Recommendation:-</div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
